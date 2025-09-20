@@ -1,22 +1,22 @@
 let fs = require('fs')
 
-global.owner = ['6281351047727'] // Put your number here
-global.mods = [] // Want some help?
+global.owner = ['2349125310881'] // Your number (NØBIEZ)
+global.mods = [] 
 global.prems = JSON.parse(fs.readFileSync('./src/premium.json'))
-global.APIs = { // API Prefix
-  // name: 'https://website'
+
+// APIs
+global.APIs = { 
   nrtm: 'https://nurutomo.herokuapp.com',
   bg: 'http://bochil.ddns.net',
   xteam: 'https://api.xteam.xyz',
-  melcanz: 'httpa://melcanz.com',
+  melcanz: 'https://melcanz.com',
   lol: 'https://api.lolhuman.xyz',
   zahir: 'https://zahirr-web.herokuapp.com',
   zeks: 'https://api.zeks.xyz',
   pencarikode: 'https://pencarikode.xyz',
   LeysCoder: 'https://leyscoders-api.herokuapp.com'
 }
-global.APIKeys = { // APIKey Here
-  // 'https://website': 'apikey'
+global.APIKeys = { 
   'https://api.xteam.xyz': 'apivproject',
   'https://melcanz.com': 'elaina',
   'https://api.lolhuman.xyz': 'pkebgk8248jskrkfm',
@@ -26,32 +26,33 @@ global.APIKeys = { // APIKey Here
   'https://leyscoders-api.herokuapp.com': 'dappakntlll'
 }
 
-// Sticker WM
-global.stiker_wait = 'Stiker sedang dibuat'
-global.packname = 'ShiraoriBOT Multi device'
-global.author = 'Ilmanhdyt'
-global.namabot = 'ShiraoriBOT'
-global.fla = 'https://www6.flamingtext.com/net-fu/proxy_form.cgi?&imageoutput=true&script=runner-logo&doScale=true&scaleWidth=800&scaleHeight=500&fontsize=100&text='
-global.wm = '© ShiraoriBOT-Md • Ilmanhdyt'
-global.media = 'https://telegra.ph/file/5d45a3d1e12726d98c5e4.jpg'
+// Sticker watermark
+global.stiker_wait = 'Hold up, making ur sticker...'
+global.packname = 'NØBIEZ BOT'
+global.author = 'Justanoob Community'
+global.namabot = 'NØBIEZ BOT'
+global.fla = 'https://www6.flamingtext.com/net-fu/proxy_form.cgi?&imageoutput=true&script=sketch-name&doScale=true&scaleWidth=800&scaleHeight=500&fontsize=100&text='
+global.wm = '© Justanoob • NØBIEZ'
+global.media = 'https://telegra.ph/file/5d45a3d1e12726d98c5e4.jpg' // Replace with your logo link if you want
 
-global.wait = '_*tunggu sedang di proses...*_'
-global.eror = '_*Server Error*_'
+// Messages
+global.wait = '_*Wait bro... processing...*_'
+global.eror = '_*Server Error, try later*_'
 
-global.dtu = 'ɪɴꜱᴛᴀɢʀᴀᴍ'
-global.urlnya = "https://www.instagram.com/ilmanhdyt_"
+global.dtu = 'WhatsApp Channel'
+global.urlnya = "https://www.whatsapp.com/channel/0029VaVDqio60eBmVyvN1E3W" // your NØBIEZ channel
 
 //============= callButtons =============//
 global.dtc = 'ᴄᴀʟʟ ᴏᴡɴᴇʀ'
-global.phn = '+62 813-5104-7727'
+global.phn = '+2349125310881'
 
 //============= Games ================//
-global.benar = '_*Benar✅*_'
-global.salah = '_*Salah❌*_'
-global.dikit = "dikit lagi, semangat ya :')"
+global.benar = '_*Correct✅*_'
+global.salah = '_*Wrong❌*_'
+global.dikit = "Almost there, keep going 🔥"
 
-
-global.multiplier = 69 // The higher, The harder levelup
+// RPG system
+global.multiplier = 42 // Lower = easier level up
 
 global.rpg = {
   emoticon(string) {
@@ -73,7 +74,7 @@ global.rpg = {
       batu: '🪨',
       string: '🕸️',
       kuda: '🐎',
-      kucing: '🐈' ,
+      kucing: '🐈',
       anjing: '🐕',
       petFood: '🍖',
       gold: '👑',
@@ -85,7 +86,7 @@ global.rpg = {
   }
 }
 
-
+// Hot reload
 let chalk = require('chalk')
 let file = require.resolve(__filename)
 fs.watchFile(file, () => {
